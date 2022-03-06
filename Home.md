@@ -1,6 +1,6 @@
 # À faire
 
-- formulaire avec nom, age, poids générés par défaut
+- formulaire avec nom, poids générés par défaut
 - ajouter des tas de portraits
 - noms générés par défaut selon coterie
 

@@ -1,6 +1,8 @@
 # À faire
 
-- formulaire avec nom, poids générés par défaut
+- tous les noms de base de toutes les coteries
+
+- formulaire avec taille, poids générés par défaut à la fin
 - ajouter des tas de portraits
 - noms générés par défaut selon coterie
 

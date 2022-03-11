@@ -6,3 +6,6 @@
 ## Voie
 - triage des voies avec affichage des effets de chacune
 - ajouter le filtrage par voie(métier)
+
+## Bonus un jour
+ - jouer une musique selon la coterie sélectionnée

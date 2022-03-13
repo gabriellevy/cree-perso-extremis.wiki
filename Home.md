@@ -1,7 +1,7 @@
 # À faire
 
 - formulaire avec taille, poids générés par défaut à la fin
-- ajouter des tas de portraits
+- ajouter des tas de portraits : nomCotTempliers, nomCotTranshumanistes
 
 ## Voie
 - triage des voies avec affichage des effets de chacune

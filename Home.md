@@ -1,6 +1,6 @@
 # À faire
 
-- gérer le erso comme contexte (incluant le fond, les couleursn fonts...) ex : https://openclassrooms.com/fr/courses/7150606-creez-une-application-react-complete/7256029-partagez-vos-donnees-avec-le-contexte-et-usecontext
+- ajouter les caracs, puis leur sélection en drag and drop
 
 - formulaire avec taille, poids générés par défaut à la fin
 - ajouter des tas de portraits : nomCotTempliers, nomCotTranshumanistes

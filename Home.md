@@ -1,7 +1,6 @@
 # À faire
 
-- ajouter les caracs, puis leur sélection en drag and drop
-
+- sélection des caracs en drag and drop
 - formulaire avec taille, poids générés par défaut à la fin
 - ajouter des tas de portraits : nomCotTempliers, nomCotTranshumanistes
 

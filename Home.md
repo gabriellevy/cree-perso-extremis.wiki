@@ -10,3 +10,4 @@
 ## Bonus un jour
  - jouer une musique selon la coterie sélectionnée
 - sélection des caracs en drag and drop
+- manque de portraits de femmes transhumanistes et orks

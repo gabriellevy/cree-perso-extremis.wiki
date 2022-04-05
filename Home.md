@@ -1,6 +1,6 @@
 # À faire
 - formulaire avec taille, poids générés par défaut à la fin
-- ajouter des tas de portraits : nomCotTempliers, nomCotTranshumanistes
+- ajouter des tas de portraits : nomCotTempliers
  - effet des coteries sur les caracs
 
 ## Voie

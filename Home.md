@@ -1,6 +1,4 @@
 # À faire
-
-- sélection des caracs en drag and drop
 - formulaire avec taille, poids générés par défaut à la fin
 - ajouter des tas de portraits : nomCotTempliers, nomCotTranshumanistes
 
@@ -10,3 +8,4 @@
 
 ## Bonus un jour
  - jouer une musique selon la coterie sélectionnée
+- sélection des caracs en drag and drop

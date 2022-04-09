@@ -1,7 +1,7 @@
 # À faire
-- ajouter données ds compétences et voies
+- ajouter données des coteries (rapport aux voies)
+ - affichage et effet des coteries sur les caracs et sur les compétences
 - formulaire avec taille, poids générés par défaut à la fin
- - effet des coteries sur les caracs
 
 ## Voie
 - triage des voies avec affichage des effets de chacune

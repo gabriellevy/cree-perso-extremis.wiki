@@ -8,6 +8,7 @@
 - ajouter le filtrage par voie(métier)
 
 ## Bonus un jour
+ - utiliser comme portarits toutes els images en stock dans le dossier travail-images
  - jouer une musique selon la coterie sélectionnée
 - sélection des caracs en drag and drop
 - manque de portraits de femmes transhumanistes et orks

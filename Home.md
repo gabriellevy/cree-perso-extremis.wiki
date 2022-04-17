@@ -1,5 +1,6 @@
 # À faire
 - ajouter données des coteries (rapport aux voies)
+- calculer et afficher le nombre de points de magie du perso
  - affichage et effet des coteries sur les caracs et sur les compétences
 - formulaire avec taille, poids générés par défaut à la fin
 

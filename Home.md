@@ -8,6 +8,9 @@
 - triage des voies avec affichage des effets de chacune
 - ajouter le filtrage par voie(métier)
 
+## FInalisation
+ - limiter la richesse des templiers à 1 max.
+
 ## Bonus un jour
  - utiliser comme portarits toutes els images en stock dans le dossier travail-images
  - jouer une musique selon la coterie sélectionnée

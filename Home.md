@@ -1,11 +1,11 @@
 # À faire
 - calculer et afficher le nombre de points de magie du perso
- - affichage et effet des coteries sur les caracs et sur les compétences
 - formulaire avec taille, poids générés par défaut à la fin
 
 ## Voie
 - triage des voies avec affichage des effets de chacune
-- ajouter le filtrage par voie(métier)
+- sélection en drag and drop
+- ajouter le filtrage des portraits par prmeière voie(métier)
 
 ## FInalisation
  - limiter la richesse des templiers à 1 max.

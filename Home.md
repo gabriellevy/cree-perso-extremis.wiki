@@ -3,8 +3,6 @@
 - formulaire avec taille, poids générés par défaut à la fin
 
 ## Voie
-- triage des voies avec affichage des effets de chacune
-- sélection en drag and drop
 - ajouter le filtrage des portraits par prmeière voie(métier)
 
 ## FInalisation

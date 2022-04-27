@@ -3,10 +3,7 @@
 - formulaire avec taille, poids générés par défaut à la fin
 
 ## Voie
-- ajouter le filtrage des portraits par prmeière voie(métier)
-
-## FInalisation
- - limiter la richesse des templiers à 1 max.
+- ajouter le filtrage des portraits par première voie(métier)
 
 ## Bonus un jour
  - utiliser comme portarits toutes els images en stock dans le dossier travail-images

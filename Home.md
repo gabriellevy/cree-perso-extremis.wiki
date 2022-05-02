@@ -1,5 +1,4 @@
 # À faire (facile)
- - ajouter tous les événements aléatoires
 - manque de portraits de femmes transhumanistes et orks
  - utiliser comme portraits toutes les images en stock dans le dossier travail-images
 
